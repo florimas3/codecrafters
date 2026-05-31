@@ -8,6 +8,8 @@ const rl = createInterface({
 
 rl.on('line', (command) => {
   console.log(`${command}: command not found`);
+
+  rl.prompt();
 });
 
 // TODO: Uncomment the code below to pass the first stage
