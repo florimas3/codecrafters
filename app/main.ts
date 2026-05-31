@@ -6,5 +6,9 @@ const rl = createInterface({
   prompt: "$ ",
 });
 
+rl.on('line', (command) => {
+  console.log(`${command}: command not found`);
+});
+
 // TODO: Uncomment the code below to pass the first stage
 rl.prompt();
