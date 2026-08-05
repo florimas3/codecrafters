@@ -15,7 +15,7 @@ const handleEcho = (command) => {
 };
 
 const handleType = (command) => {
-  console.log(`${command} is a shell builtin`);
+  console.log(`${command.slice(5)} is a shell builtin`);
 }
 
 rl.on('line', (command) => {
