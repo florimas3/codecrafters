@@ -6,11 +6,11 @@ const rl = createInterface({
   prompt: "$ ",
 });
 
-const handleCMDdNotFound(command) => {
+const handleCMDdNotFound = (command) => {
   console.log(`${command}: command not found`);
 };
 
-const handleEcho(command) => {
+const handleEcho = (command) => {
   console.log(command.slice(5));
 };
 
