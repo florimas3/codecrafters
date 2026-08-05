@@ -14,6 +14,10 @@ const handleEcho = (command) => {
   console.log(command.slice(5));
 };
 
+const handleType = (command) => {
+  console.log(`${command} is a shell builtin`);
+}
+
 rl.on('line', (command) => {
   switch (command) {
     case 'exit':
@@ -22,6 +26,8 @@ rl.on('line', (command) => {
     default:
       if (command.startsWith("echo ")) {
         handleEcho(command);
+      } else if (command.startsWith("type")) {
+        handleType(command);
       } else {
         handleCMDdNotFound(command);
       }
