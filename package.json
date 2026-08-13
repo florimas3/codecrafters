@@ -6,6 +6,10 @@
     "dev": "bun run app/main.ts"
   },
   "devDependencies": {
-    "@types/bun": "latest"
+    "@types/bun": "latest",
+    "@types/which": "^3.0.4"
+  },
+  "dependencies": {
+    "which": "^7.0.0"
   }
 }
